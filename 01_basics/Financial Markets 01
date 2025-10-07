@@ -1,0 +1,63 @@
+### Market Efficiency
+One of the major key concepts in financial markets is market efficiency. This is a broad term to describe how well asset prices reflect all available information.
+
+The Efficient Market Hypothesis (EMH) is a theoretical framework that suggests it is impossible to consistently 'beat the market', since prices always incorporate known information. This hypothesis comes in three possible forms:
+
+Weak Form Efficiency - Current prices reflect all past trading data, meaning historical trends cannot predict future prices.
+Semi-Strong Form Efficiency - Prices reflect all publicly available information, such as earnings reports and economic news.
+Strong Form Efficiency - Prices incorporate all information, including private (insider) knowledge, making it impossible to gain an advantage.
+
+**Quantitative trading exists despite this theory because markets are not always perfectly efficient in practice. While EMH suggests that consistently beating the market is impossible, inefficiencies can still arise due to behavioral biases, market microstructure issues, and temporary mispricings.**
+
+### Types of trades
+
+**Market Makers** - Firms and institutions that provide liquidity for a market by continuously buying and selling securities, balancing sellers and buyers respectively.
+**Market Takers** - Traders who attempt to seek price disparities in securities, and exploit them to generate a profit
+
+### Equity Markets (Stock Markets)
+
+Investors buy and sell ownership shares in companies.
+When a company issues stock, investors become partial owners and can earn profits through price appreciation and dividends.
+Examples: NYSE, NASDAQ, London Stock Exchange.
+
+### Fixed Income Markets (Bond Markets)
+
+Involves trading of bonds, which are debt instruments issued by corporations or governments.
+Bondholders lend money to the issuer in exchange for interest payments and principal repayment at maturity.
+Governments issue bonds (e.g., U.S. Treasuries) to fund projects, while corporations use them to raise capital for growth.
+
+### Derivatives Markets
+
+A derivative is a financial instrument whose value depends on an underlying asset (stock, bond, commodity, etc.).
+Example: Futures contracts — agreements to buy or sell an asset at a fixed price on a future date.
+
+Other common derivatives:
+Options – Right (but not obligation) to buy or sell an asset at a predetermined price.
+Swaps – Agreements to exchange cash flows, such as interest rate swaps.
+
+### Foreign Exchange Markets (Forex / FX)
+
+The global marketplace for trading currencies (e.g., USD, EUR, GBP, JPY).
+It is the largest financial market, with over $7 trillion traded daily.
+Participants include central banks, corporations, hedge funds, and retail traders.
+
+### Commodities Markets
+
+Involves trading of raw materials and natural resources, such as gold, oil, and agricultural goods.
+
+Divided into categories:
+| Category                     | Examples               |
+| ---------------------------- | ---------------------- |
+| **Energy Commodities**       | Crude oil, natural gas |
+| **Metals**                   | Gold, silver, copper   |
+| **Agricultural Commodities** | Wheat, coffee, corn    |
+
+### Key Takeaway
+
+Each market serves a distinct purpose:
+
+- Equity: ownership & growth
+- Fixed income: lending & stability
+- Derivatives: risk management & speculation
+- Forex: currency exchange
+- Commodities: real asset exposure
